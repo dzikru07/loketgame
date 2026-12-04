@@ -749,7 +749,7 @@ export default function HomePage() {
             <div
               className="hero-backdrop"
               key={activeWorld.id}
-              style={{ "--hero-accent": activeWorld.accent }}
+              style={{ "--hero-accent": activeWorld.accent } as CSSProperties}
             >
               <GameImage
                 game={activeWorld}
